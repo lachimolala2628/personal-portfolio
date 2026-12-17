@@ -8,10 +8,12 @@ const contactLinks = [
     },
     {
         label: 'LinkedIn',
+        value: 'ayush-kumar',
         href: 'https://www.linkedin.com/in/ayush-kumar2822',
     },
     {
         label: 'GitHub',
+        value: 'lachimolala2628',
         href: 'https://github.com/lachimolala2628',
     },
 ];
