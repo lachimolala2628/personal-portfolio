@@ -27,16 +27,6 @@
 }
 
 :root {
-    /* Colors */
-    --color-bg: #1a1a1a;
-    --color-surface: #262626;
-    --color-surface-elevated: #2e2e2e;
-    --color-border: #404040;
-    --color-text-primary: #e5e5e5;
-    --color-text-secondary: #a3a3a3;
-    --color-accent: #4f89c4;
-    /* your cream/tan accent from the current design */
-
     /* Window-specific */
     --titlebar-height: 40px;
     --taskbar-height: 56px;
@@ -68,7 +58,7 @@
     --color-border: #3f3f3f;
     --color-text-primary: #f0ece5;
     --color-text-secondary: #a8a29a;
-    --color-accent: #d4a373;
+    --color-accent: #4f89c4;
 }
 
 [data-theme='light'] {
@@ -78,7 +68,7 @@
     --color-border: #d6cfc0;
     --color-text-primary: #232323;
     --color-text-secondary: #6b6558;
-    --color-accent: #1e5fb8;
+    --color-accent: #4f89c4;
 }
 
 * {

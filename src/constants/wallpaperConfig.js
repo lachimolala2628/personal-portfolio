@@ -6,25 +6,37 @@ export const wallpapers = [
     {
         id: 'grainy-blue',
         name: 'Grainy Blue',
-        gradient: grainy('linear-gradient(180deg, #215382 0%, #5887b5 60%, #c4d6e6 100%)'),
+        gradient: grainy('linear-gradient(180deg, #215382 0%, #5887b5 60%, #8cb0d1 100%)'),
         accent: '#4f89c4',
     },
     {
         id: 'grainy-green',
         name: 'Grainy Green',
-        gradient: grainy('linear-gradient(180deg, #324720 0%, #6d825d 60%, #c8d1be 100%)'),
+        gradient: grainy('linear-gradient(180deg, #324720 0%, #6d825d 60%, #99ab8b 100%)'),
         accent: '#7f9c58',
     },
     {
         id: 'grainy-purple',
         name: 'Grainy Purple',
-        gradient: grainy('linear-gradient(180deg, #352b59 0%, #6d648f 60%, #c8c4d6 100%)'),
+        gradient: grainy('linear-gradient(180deg, #352b59 0%, #6d648f 60%, #9890b5 100%)'),
         accent: '#8b7fc1',
     },
     {
         id: 'grainy-black',
         name: 'Grainy Black',
-        gradient: grainy('linear-gradient(180deg, #141414 0%, #4d4d4d 58%, #b8b8b8 100%)'),
+        gradient: grainy('linear-gradient(180deg, #141414 0%, #4d4d4d 58%, #8c8c8c 100%)'),
         accent: '#9a9a9a',
+    },
+    {
+        id: 'grainy-amber',
+        name: 'Grainy Amber',
+        gradient: grainy('linear-gradient(180deg, #8a4310 0%, #d48b3c 60%, #e6b778 100%)'),
+        accent: '#cf8a3a',
+    },
+    {
+        id: 'grainy-blush',
+        name: 'Grainy Blush',
+        gradient: grainy('linear-gradient(180deg, #873d47 0%, #cc8684 60%, #e0a7a8 100%)'),
+        accent: '#c9737b',
     },
 ];
