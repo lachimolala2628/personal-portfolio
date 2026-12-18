@@ -1,38 +1,30 @@
+const GRAIN = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E")`;
+
+const grainy = (gradient) => `${GRAIN}, ${gradient}`;
+
 export const wallpapers = [
     {
-        id: 'spring-warmth',
-        name: 'Spring Warmth',
-        gradient: 'linear-gradient(to top, #fad0c4 0%, #ffd1ff 100%)',
-        accent: '#d17a94',
+        id: 'grainy-blue',
+        name: 'Grainy Blue',
+        gradient: grainy('linear-gradient(180deg, #215382 0%, #5887b5 60%, #c4d6e6 100%)'),
+        accent: '#4f89c4',
     },
     {
-        id: 'slick-carbon',
-        name: 'Slick Carbon',
-        gradient: 'linear-gradient(to bottom, #323232 0%, #3F3F3F 40%, #1C1C1C 150%)',
-        accent: '#c9c4bc',
+        id: 'grainy-green',
+        name: 'Grainy Green',
+        gradient: grainy('linear-gradient(180deg, #324720 0%, #6d825d 60%, #c8d1be 100%)'),
+        accent: '#7f9c58',
     },
     {
-        id: 'landing-aircraft',
-        name: 'Landing Aircraft',
-        gradient: 'linear-gradient(-225deg, #5D9FFF 0%, #B8DCFF 48%, #6BBBFF 100%)',
-        accent: '#1e5fb8',
+        id: 'grainy-purple',
+        name: 'Grainy Purple',
+        gradient: grainy('linear-gradient(180deg, #352b59 0%, #6d648f 60%, #c8c4d6 100%)'),
+        accent: '#8b7fc1',
     },
     {
-        id: 'sun-veggie',
-        name: 'Sun Veggie',
-        gradient: 'linear-gradient(-225deg, #20E2D7 0%, #F9FEA5 100%)',
-        accent: '#0e7c76',
-    },
-    {
-        id: 'love-kiss',
-        name: 'Love Kiss',
-        gradient: 'linear-gradient(to top, #ff0844 0%, #ffb199 100%)',
-        accent: '#c81e3a',
-    },
-    {
-        id: 'everlasting-sky',
-        name: 'Everlasting Sky',
-        gradient: 'linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%)',
-        accent: '#b8865b',
+        id: 'grainy-black',
+        name: 'Grainy Black',
+        gradient: grainy('linear-gradient(180deg, #141414 0%, #4d4d4d 58%, #b8b8b8 100%)'),
+        accent: '#9a9a9a',
     },
 ];
