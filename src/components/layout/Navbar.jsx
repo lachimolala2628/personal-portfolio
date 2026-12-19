@@ -75,7 +75,7 @@ const Navbar = () => {
                                 </div>
                                 <input
                                     type="range"
-                                    min="30"
+                                    min="70"
                                     max="100"
                                     value={brightness}
                                     onChange={(e) => setBrightness(Number(e.target.value))}
